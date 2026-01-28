@@ -1,0 +1,6 @@
+#!/bin/bash
+# 基金分析工具快捷启动脚本
+# 使用方法: ./fund 017193 -a 13881 -p 12.09
+
+cd "$(dirname "$0")"
+node index.js "$@"
